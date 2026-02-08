@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --color-ecobank-dark: #0a1929;
+  --color-ecobank-card: #132f4c;
+  --color-ecobank-accent: #00a878;
+  --color-ecobank-blue: #2e86ab;
+  --color-ecobank-orange: #f57c00;
+  --color-ecobank-red: #ef5350;
+  --color-ecobank-success: #4caf50;
+
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0a1929 0%, #1a365d 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a1929;
+}
+::-webkit-scrollbar-thumb {
+  background: #2e86ab;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a96bb;
+}
+
+/* Glowing effects */
+.glow-success {
+  box-shadow: 0 0 20px rgba(76, 175, 80, 0.4);
+}
+.glow-error {
+  box-shadow: 0 0 20px rgba(239, 83, 80, 0.4);
+}
+.glow-processing {
+  box-shadow: 0 0 20px rgba(46, 134, 171, 0.4);
+}
+
+/* Recharts tooltip fix */
+.recharts-tooltip-wrapper {
+  z-index: 50;
+}
+
+/* Select dropdown styling */
+select option {
+  background: #132f4c;
+  color: #fff;
+}

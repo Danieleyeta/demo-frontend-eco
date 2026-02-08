@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(xcopy \"c:\\\\Users\\\\MuhammedAgbaje\\\\ecobank-frontend-temp\\\\*\" \"c:\\\\Users\\\\MuhammedAgbaje\\\\ecobank-frontend\"\" /E /Y /I 2>&1 && rmdir /S /Q \"c:UsersMuhammedAgbajeecobank-frontend-temp \")"
+    ]
+  }
+}
